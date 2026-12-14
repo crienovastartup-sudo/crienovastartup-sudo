@@ -2,7 +2,7 @@
 
 # David Araújo · INTERA Technology
 
-**Sistemas de gestão, ERP e agentes de IA construídos para operações reais**
+**Sistemas de gestão, ERP e agentes de IA construídos para operações reais**<br>
 *Business systems, ERP and AI agents built for real-world operations*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Ara%C3%BAjo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davidjaraujo)
